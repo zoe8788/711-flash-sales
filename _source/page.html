@@ -997,7 +997,7 @@ function drawWeekly(camp,sel){
   card.hidden=false;
   const D=(s)=>parse(s), dd=(a,b)=>Math.round((D(b)-D(a))/DAY);
   const endStr=camp.points_end||camp.end;
-  const items=rows.map((p)=>({name:p.product,unit:Number(p.revenue)/Number(p.sold),ordered:p.ordered==null?null:Number(p.ordered),added:!!p.added,first:p.first_order==null?(p.ordered==null?null:Number(p.ordered)):Number(p.first_order),addQ:p.add_qty==null?0:Number(p.add_qty),cum:weeks.map((w)=>Number(p.weekly_cum[w]||0))}));
+  const items=rows.map((p)=>({name:p.product,unit:Number(p.revenue)/Number(p.sold),ordered:p.ordered==null?null:Number(p.ordered),added:!!p.added,first:p.first_order==null?(p.ordered==null?null:Number(p.ordered)):Number(p.first_order),addQ:p.add_qty==null?0:Number(p.add_qty),cum:weeks.map((w)=>Number(p.weekly_cum[w]||0)),stopped:!!p.stopped}));
   // weekly periods
   const per=weeks.map((w,i)=>{const from=i?d3.utcDay.offset(D(weeks[i-1]),1):D(camp.start);const days=Math.round((D(w)-from)/DAY)+1;
     const qty=d3.sum(items,(it)=>it.cum[i]-(i?it.cum[i-1]:0));const rev=d3.sum(items,(it)=>(it.cum[i]-(i?it.cum[i-1]:0))*it.unit);
@@ -1010,7 +1010,7 @@ function drawWeekly(camp,sel){
   const fc={low:0,high:0,lowQ:0,highQ:0};const futWeeks=[];
   items.forEach((it)=>{
     const lastQ=it.cum[it.cum.length-1]-(it.cum.length>1?it.cum[it.cum.length-2]:0);
-    const rate=lastQ/last.days;const cap=it.ordered==null?Infinity:Math.max(0,it.ordered-it.cum[it.cum.length-1]);
+    const rate=lastQ/last.days;const cap=it.stopped?0:it.ordered==null?Infinity:Math.max(0,it.ordered-it.cum[it.cum.length-1]);
     let left=remain,k=0,lo=0,hi=0;
     while(left>0){k++;const d=Math.min(7,left);left-=d;
       const h=Math.max(0,Math.min(rate*d,cap-hi)),l=Math.max(0,Math.min(rate*d*(r==null?0.5:Math.pow(r,k)),cap-lo));hi+=h;lo+=l;
