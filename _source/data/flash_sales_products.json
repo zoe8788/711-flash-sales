@@ -3581,5 +3581,425 @@
 "first_order": 495,
 "add_qty": 252,
 "add_arrival": "11/20"
+},
+{
+"campaign": "pingu-2612",
+"no": 1,
+"category": "戶外/旅行",
+"product": "PG旅行收納袋三件組",
+"ordered": 1485,
+"sold": 419,
+"revenue": 167181,
+"added": false,
+"retail_price": 399,
+"weekly_cum": {
+"2026-12-09": 419
+}
+},
+{
+"campaign": "pingu-2612",
+"no": 2,
+"category": "女生包包/精品",
+"product": "PG收納風琴包",
+"ordered": 980,
+"sold": 685,
+"revenue": 136315,
+"added": false,
+"retail_price": 199,
+"weekly_cum": {
+"2026-12-09": 685
+}
+},
+{
+"campaign": "pingu-2612",
+"no": 3,
+"category": "女生包包/精品",
+"product": "PG兩用雙杯飲料袋",
+"ordered": 1980,
+"sold": 367,
+"revenue": 91383,
+"added": false,
+"retail_price": 249,
+"weekly_cum": {
+"2026-12-09": 367
+}
+},
+{
+"campaign": "pingu-2612",
+"no": 4,
+"category": "服飾",
+"product": "(視力檢查)PG印花T恤",
+"ordered": 247,
+"sold": 115,
+"revenue": 80385,
+"added": false,
+"retail_price": 699,
+"weekly_cum": {
+"2026-12-09": 115
+}
+},
+{
+"campaign": "pingu-2612",
+"no": 5,
+"category": "服飾",
+"product": "(復古水洗)PG印花T恤",
+"ordered": 247,
+"sold": 43,
+"revenue": 30057,
+"added": false,
+"retail_price": 699,
+"weekly_cum": {
+"2026-12-09": 43
+}
+},
+{
+"campaign": "pingu-2612",
+"no": 6,
+"category": "女生包包/精品",
+"product": "PG條紋刺繡翻轉包",
+"ordered": 792,
+"sold": 177,
+"revenue": 88323,
+"added": false,
+"retail_price": 499,
+"weekly_cum": {
+"2026-12-09": 177
+}
+},
+{
+"campaign": "pingu-2612",
+"no": 7,
+"category": "女生包包/精品",
+"product": "PG牛仔肩背包",
+"ordered": 297,
+"sold": 75,
+"revenue": 37425,
+"added": false,
+"retail_price": 499,
+"weekly_cum": {
+"2026-12-09": 75
+}
+},
+{
+"campaign": "pingu-2612",
+"no": 8,
+"category": "居家生活",
+"product": "PG造型地墊",
+"ordered": 297,
+"sold": 85,
+"revenue": 33915,
+"added": false,
+"retail_price": 399,
+"weekly_cum": {
+"2026-12-09": 85
+}
+},
+{
+"campaign": "pingu-2612",
+"no": 9,
+"category": "戶外/旅行",
+"product": "PG甜甜圈旅行枕",
+"ordered": 495,
+"sold": 124,
+"revenue": 74276,
+"added": false,
+"retail_price": 599,
+"weekly_cum": {
+"2026-12-09": 124
+}
+},
+{
+"campaign": "pingu-2612",
+"no": 10,
+"category": "戶外/旅行",
+"product": "PG折疊自動傘",
+"ordered": 594,
+"sold": 102,
+"revenue": 50898,
+"added": false,
+"retail_price": 499,
+"weekly_cum": {
+"2026-12-09": 102
+}
+},
+{
+"campaign": "pingu-2612",
+"no": 11,
+"category": "戶外/旅行",
+"product": "PG車用頸枕",
+"ordered": 792,
+"sold": 173,
+"revenue": 69027,
+"added": false,
+"retail_price": 399,
+"weekly_cum": {
+"2026-12-09": 173
+}
+},
+{
+"campaign": "pingu-2612",
+"no": 12,
+"category": "居家生活",
+"product": "PG護腕滑鼠墊",
+"ordered": 396,
+"sold": 134,
+"revenue": 40066,
+"added": false,
+"retail_price": 299,
+"weekly_cum": {
+"2026-12-09": 134
+}
+},
+{
+"campaign": "pingu-2612",
+"no": 13,
+"category": "餐廚用品",
+"product": "(粉色)PG造型保溫瓶",
+"ordered": 792,
+"sold": 33,
+"revenue": 26367,
+"added": false,
+"retail_price": 799,
+"weekly_cum": {
+"2026-12-09": 33
+}
+},
+{
+"campaign": "pingu-2612",
+"no": 14,
+"category": "餐廚用品",
+"product": "(藍色)PG造型保溫瓶",
+"ordered": 792,
+"sold": 84,
+"revenue": 67116,
+"added": false,
+"retail_price": 799,
+"weekly_cum": {
+"2026-12-09": 84
+}
+},
+{
+"campaign": "pingu-2612",
+"no": 15,
+"category": "餐廚用品",
+"product": "(PINGU)立體餐盤",
+"ordered": 495,
+"sold": 208,
+"revenue": 82992,
+"added": false,
+"retail_price": 399,
+"weekly_cum": {
+"2026-12-09": 208
+}
+},
+{
+"campaign": "pingu-2612",
+"no": 16,
+"category": "餐廚用品",
+"product": "(PINGA)立體餐盤",
+"ordered": 495,
+"sold": 112,
+"revenue": 44688,
+"added": false,
+"retail_price": 399,
+"weekly_cum": {
+"2026-12-09": 112
+}
+},
+{
+"campaign": "pingu-2612",
+"no": 17,
+"category": "餐廚用品",
+"product": "(PINGU)躺平餐盤",
+"ordered": 495,
+"sold": 92,
+"revenue": 36708,
+"added": false,
+"retail_price": 399,
+"weekly_cum": {
+"2026-12-09": 92
+}
+},
+{
+"campaign": "pingu-2612",
+"no": 18,
+"category": "餐廚用品",
+"product": "(PINGA)躺平餐盤",
+"ordered": 495,
+"sold": 68,
+"revenue": 27132,
+"added": false,
+"retail_price": 399,
+"weekly_cum": {
+"2026-12-09": 68
+}
+},
+{
+"campaign": "pingu-2612",
+"no": 19,
+"category": "居家生活",
+"product": "(奶油白)PG彈蓋垃圾桶",
+"ordered": 297,
+"sold": 23,
+"revenue": 16077,
+"added": false,
+"retail_price": 699,
+"weekly_cum": {
+"2026-12-09": 23
+}
+},
+{
+"campaign": "pingu-2612",
+"no": 20,
+"category": "居家生活",
+"product": "(復古紅)PG彈蓋垃圾桶",
+"ordered": 297,
+"sold": 14,
+"revenue": 9786,
+"added": false,
+"retail_price": 699,
+"weekly_cum": {
+"2026-12-09": 14
+}
+},
+{
+"campaign": "pingu-2612",
+"no": 21,
+"category": "居家生活",
+"product": "(PINGU)珊瑚絨擦手巾",
+"ordered": 495,
+"sold": 61,
+"revenue": 12139,
+"added": false,
+"retail_price": 199,
+"weekly_cum": {
+"2026-12-09": 61
+}
+},
+{
+"campaign": "pingu-2612",
+"no": 22,
+"category": "居家生活",
+"product": "(PINGA)珊瑚絨擦手巾",
+"ordered": 495,
+"sold": 57,
+"revenue": 11343,
+"added": false,
+"retail_price": 199,
+"weekly_cum": {
+"2026-12-09": 57
+}
+},
+{
+"campaign": "pingu-2612",
+"no": 23,
+"category": "髮飾",
+"product": "PG復古波點髮夾2入組",
+"ordered": 792,
+"sold": 81,
+"revenue": 16119,
+"added": false,
+"retail_price": 199,
+"weekly_cum": {
+"2026-12-09": 81
+}
+},
+{
+"campaign": "pingu-2612",
+"no": 24,
+"category": "髮飾",
+"product": "PG萌趣角色髮夾3入組",
+"ordered": 792,
+"sold": 244,
+"revenue": 48556,
+"added": false,
+"retail_price": 199,
+"weekly_cum": {
+"2026-12-09": 244
+}
+},
+{
+"campaign": "pingu-2612",
+"no": 25,
+"category": "髮飾",
+"product": "PG蕾絲格紋髮圈",
+"ordered": 792,
+"sold": 33,
+"revenue": 8217,
+"added": false,
+"retail_price": 249,
+"weekly_cum": {
+"2026-12-09": 33
+}
+},
+{
+"campaign": "pingu-2612",
+"no": 26,
+"category": "髮飾",
+"product": "PG法式拼接髮圈",
+"ordered": 792,
+"sold": 49,
+"revenue": 12201,
+"added": false,
+"retail_price": 249,
+"weekly_cum": {
+"2026-12-09": 49
+}
+},
+{
+"campaign": "pingu-2612",
+"no": 27,
+"category": "戶外/旅行",
+"product": "PG汽車遮陽板",
+"ordered": 396,
+"sold": 181,
+"revenue": 54119,
+"added": false,
+"retail_price": 299,
+"weekly_cum": {
+"2026-12-09": 181
+}
+},
+{
+"campaign": "pingu-2612",
+"no": 28,
+"category": "餐廚用品",
+"product": "PG2.8L主廚造型砂鍋組",
+"ordered": 297,
+"sold": 61,
+"revenue": 121939,
+"added": false,
+"retail_price": 1999,
+"weekly_cum": {
+"2026-12-09": 61
+}
+},
+{
+"campaign": "pingu-2612",
+"no": 29,
+"category": "居家生活",
+"product": "(紅)PG吐司機免打孔掛勾",
+"ordered": 792,
+"sold": 130,
+"revenue": 19370,
+"added": false,
+"retail_price": 149,
+"weekly_cum": {
+"2026-12-09": 130
+}
+},
+{
+"campaign": "pingu-2612",
+"no": 30,
+"category": "居家生活",
+"product": "(黃)PG吐司機免打孔掛勾",
+"ordered": 792,
+"sold": 131,
+"revenue": 19519,
+"added": false,
+"retail_price": 149,
+"weekly_cum": {
+"2026-12-09": 131
+}
 }
 ]

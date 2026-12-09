@@ -54,3 +54,9 @@ Claude 裡另有一份舊的 Dashboard Artifact（https://claude.ai/artifact/5SL
 - 檔期設 `arrivals`：[{no, product, dm_price, qty, date, state, eta, eta_note}]（eta＝預計到貨日，來自商品會議記錄；`eta_asof` 為時程表日期；eta 在開賣日當天或之後會標「晚於開賣」），`arrivals_asof` 為更新日，`arrivals_note` 為補充說明。
 - 頁面在檔期卡片下方顯示「到貨進度」表；有 `date` 即算已到貨。資料來源是使用者給的到貨表（xlsx），不從 ERP 抓。
 - 萌蛙匹克延期，id 改為 `frog-2702`，2027/2/17 開始，結束日未定（`end` 留空）。
+
+## PINGU 銷售（2026-12-09 起）
+
+- 使用者給的 PINGU 銷售表沒有成本價，只有加價金額（售價）與預購銷售$，所以 pingu-2612 設 `revenue_basis: "retail"`，`revenue`＝售價 × 銷售數。拿到成本價後改回成本價含稅（成本未稅 × 1.05 × 銷售數），並拿掉 `revenue_basis`。
+- `weekly_cum` 已記 12/9 首日，但檔期還沒設 `weeks`（預估用成本價含稅，避免混用）；改回成本價後再開。
+- 有銷售資料後，到貨進度的明細預設收合。

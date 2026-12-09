@@ -33,7 +33,7 @@ html,body{margin:0;background:var(--color-bg);color:var(--color-fg);font-family:
     resetParams(){},setLink(){},refresh(){}};
   function run(){cbs.forEach((f)=>{try{f();}catch(e){console.error(e);}});}
   let w=window.innerWidth;window.addEventListener('resize',()=>{if(Math.abs(window.innerWidth-w)>20){w=window.innerWidth;run();}});
-  fetch('data/data.json?v=39946696').then((r)=>r.json()).then((d)=>{DATA=d;status='ok';cache={};run();}).catch(()=>{status='error';run();});
+  fetch('data/data.json?v=4bfaa0a2').then((r)=>r.json()).then((d)=>{DATA=d;status='ok';cache={};run();}).catch(()=>{status='error';run();});
 })();
 </script></head><body><div id="dash-root"><style>
 #dash-root [hidden]{display:none!important}
@@ -326,7 +326,7 @@ html,body{margin:0;background:var(--color-bg);color:var(--color-fg);font-family:
     <h2>到貨進度</h2>
     <p class="fs-note" id="arr-note"></p>
     <div class="fs-arr-sum" id="arr-sum"></div>
-    <div class="fs-tbox"><table data-source="campaigns"><thead><tr><th>#</th><th>商品</th><th class="num">DM 售價</th><th class="num">已到貨</th><th>到貨日／預計到貨</th><th>狀態</th></tr></thead><tbody id="arr-body"></tbody></table></div>
+    <details id="arr-det"><summary class="fs-note" style="cursor:pointer">展開商品到貨明細 ▾</summary><div class="fs-tbox"><table data-source="campaigns"><thead><tr><th>#</th><th>商品</th><th class="num">DM 售價</th><th class="num">已到貨</th><th>到貨日／預計到貨</th><th>狀態</th></tr></thead><tbody id="arr-body"></tbody></table></div></details>
   </section>
   <dialog id="dm-dialog" class="fs-dlg"><button class="fs-btn fs-dlg-x" aria-label="關閉">✕ 關閉</button><img alt="活動 DM"></dialog>
 
@@ -701,7 +701,7 @@ function draw(){
   });
   // 售價總結: only for campaigns whose sheet gives the 7-11 add-on price
   const rt=$('#retail');rt.replaceChildren();
-  const PR=dash.data('prod');const rrows=PR.status==='ok'?PR.data.filter((r)=>r.campaign===sel&&r.retail!=null):[];
+  const PR=dash.data('prod');const rrows=PR.status==='ok'?PR.data.filter((r)=>r.campaign===sel&&r.retail!=null&&!(camp&&camp.revenue_basis==='retail')):[];
   if(rrows.length){
     const tot=d3.sum(rrows,(r)=>r.retail),qty=d3.sum(rrows,(r)=>r.sold);
     const hd=el('div','hd');hd.append(el('h3',null,'售價總結'),el('p',null,'門市加價購售價 × 銷售數。看板其他營業額皆以成本價含稅計。'),el('div','big',money(tot)),el('p',null,`${fInt(qty)} 件・平均售價 ${money(tot/qty)}`));
@@ -732,6 +732,7 @@ function draw(){
        if(a.eta_note){dt.append(el('small',null,a.eta_note));}
        tr.append(el('td',null,String(a.no)),el('td',null,a.product),el('td','num',a.dm_price?(/^\d+$/.test(a.dm_price)?'$'+fInt(+a.dm_price):a.dm_price):'—'),el('td','num',a.qty!=null?fInt(a.qty):(a.date?'—':'')),dt,td);tb.append(tr);});
    }
+   {const det=$('#arr-det');if(det&&sum&&det.dataset.init!==sel){det.dataset.init=sel;det.open=!(sum.sku>0);}}
    sec.hidden=!arr.length;}
   const rm=$('#remarks');rm.replaceChildren();
   const rms=camp&&Array.isArray(camp.remarks)?camp.remarks:[];
