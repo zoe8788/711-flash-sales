@@ -2736,7 +2736,8 @@
 },
 "first_order": 800,
 "add_qty": 200,
-"add_arrival": "尚未入倉"
+"add_arrival": "尚未入倉",
+"stopped": "2026-12-09"
 },
 {
 "campaign": "miffy-2611",
