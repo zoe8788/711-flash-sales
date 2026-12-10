@@ -33,7 +33,7 @@ html,body{margin:0;background:var(--color-bg);color:var(--color-fg);font-family:
     resetParams(){},setLink(){},refresh(){}};
   function run(){cbs.forEach((f)=>{try{f();}catch(e){console.error(e);}});}
   let w=window.innerWidth;window.addEventListener('resize',()=>{if(Math.abs(window.innerWidth-w)>20){w=window.innerWidth;run();}});
-  fetch('data/data.json?v=9663f006').then((r)=>r.json()).then((d)=>{DATA=d;status='ok';cache={};run();}).catch(()=>{status='error';run();});
+  fetch('data/data.json?v=9f55f041').then((r)=>r.json()).then((d)=>{DATA=d;status='ok';cache={};run();}).catch(()=>{status='error';run();});
 })();
 </script></head><body><div id="dash-root"><style>
 #dash-root [hidden]{display:none!important}
@@ -719,11 +719,11 @@ function draw(){
      const open=camp.start?parse(camp.start):null;
      const late=arr.filter((a)=>!a.date&&a.eta&&open&&parse(a.eta)>=open);
      const noEta=arr.filter((a)=>!a.date&&!a.eta);
-     $('#arr-note').textContent=`依「我適Pingu」到貨表（${camp.arrivals_asof?md(parse(camp.arrivals_asof)):''}）與商品會議記錄的大貨時程（${camp.eta_asof?md(parse(camp.eta_asof)):''}）整理。DM 售價為快閃購價。${camp.arrivals_note?' '+camp.arrivals_note:''}`;
-     [[`${done.length}／${arr.length}`,'項已到貨',''],[fInt(units),'件已到貨',''],[String(late.length),'項預計開賣當天或之後才到','bad'],[String(noEta.length),'項還沒有預計到貨日','warn']].forEach(([v,l,cl])=>{const d=el('div');const b=el('b',null,v);if(cl&&+v>0)b.className=cl==='bad'?'fs-bad':'fs-warn';b.style.color=cl&&+v>0?`var(--color-${cl})`:'';d.append(b,el('span',null,l));sm.append(d);});
+     $('#arr-note').textContent=`依到貨回報（${camp.arrivals_asof?md(parse(camp.arrivals_asof)):''}）與商品會議記錄的大貨時程（${camp.eta_asof?md(parse(camp.eta_asof)):''}）整理。DM 售價為快閃購價。${camp.arrivals_note?' '+camp.arrivals_note:''}`;
+     [[`${done.length}／${arr.length}`,'項已到貨',''],[String(arr.filter((a)=>a.warn).length),'項已到但有狀況','warn'],[String(late.length),'項預計開賣當天或之後才到','bad'],[String(noEta.length),'項尚未到貨且沒有預計到貨日','warn']].forEach(([v,l,cl])=>{const d=el('div');const b=el('b',null,v);if(cl&&+v>0)b.className=cl==='bad'?'fs-bad':'fs-warn';b.style.color=cl&&+v>0?`var(--color-${cl})`:'';d.append(b,el('span',null,l));sm.append(d);});
      arr.forEach((a)=>{const tr=el('tr');
        const isLate=!a.date&&a.eta&&open&&parse(a.eta)>=open;
-       const cls=a.date?'ok':isLate?'bad':'wait';
+       const cls=a.date?(a.warn?'wait':'ok'):isLate?'bad':'wait';
        const st=el('span','st '+cls,(a.state||(a.date?'已到貨':'未到貨'))+(isLate?'・晚於開賣':''));const td=el('td');td.append(st);
        const dt=el('td');
        if(a.date)dt.append(a.date);

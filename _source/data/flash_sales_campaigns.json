@@ -147,37 +147,32 @@
 "end": "2026-12-31",
 "note": "",
 "dm": [],
-"arrivals_asof": "2026-11-23",
+"arrivals_asof": "2026-12-10",
 "arrivals": [
 {
 "no": 1,
 "product": "旅行收納袋三件組",
 "dm_price": "399",
 "qty": null,
-"date": null,
-"state": "待出貨",
-"eta": "2026-12-10",
-"eta_note": "11/30 出貨，海快"
+"date": "12/10 前",
+"state": "已到貨"
 },
 {
 "no": 2,
 "product": "收納風琴包",
 "dm_price": "199",
 "qty": null,
-"date": null,
-"state": "待出貨",
-"eta": "2026-12-02",
-"eta_note": "11/22 出貨，海快"
+"date": "12/10 前",
+"state": "待重工",
+"warn": true
 },
 {
 "no": 3,
 "product": "兩用雙杯飲料袋",
 "dm_price": "249",
 "qty": null,
-"date": null,
-"state": "待出貨",
-"eta": "2026-12-03",
-"eta_note": "11/23 出貨，海快"
+"date": "12/10 前",
+"state": "已到貨"
 },
 {
 "no": 4,
@@ -185,7 +180,8 @@
 "dm_price": "699",
 "qty": 250,
 "date": "11/9 到 125、11/10 到 125",
-"state": "已到貨"
+"state": "已到貨・數量不足",
+"warn": true
 },
 {
 "no": 5,
@@ -193,17 +189,16 @@
 "dm_price": "699",
 "qty": 250,
 "date": "11/9",
-"state": "已到貨"
+"state": "已到貨・數量不足",
+"warn": true
 },
 {
 "no": 6,
 "product": "條紋刺繡翻轉包",
 "dm_price": "499",
 "qty": null,
-"date": null,
-"state": "已出貨",
-"eta": null,
-"eta_note": ""
+"date": "12/10 前",
+"state": "已到貨"
 },
 {
 "no": 7,
@@ -218,20 +213,16 @@
 "product": "造型地墊",
 "dm_price": "399",
 "qty": null,
-"date": null,
-"state": "未定",
-"eta": null,
-"eta_note": ""
+"date": "12/10 前",
+"state": "已到貨"
 },
 {
 "no": 9,
 "product": "甜甜圈旅行枕",
 "dm_price": "599",
 "qty": null,
-"date": null,
-"state": "已出貨",
-"eta": "2026-11-27",
-"eta_note": ""
+"date": "12/10 前",
+"state": "已到貨"
 },
 {
 "no": 10,
@@ -245,11 +236,10 @@
 "no": 11,
 "product": "車用頸枕",
 "dm_price": "399",
-"qty": null,
-"date": null,
-"state": "生產中",
-"eta": "2026-12-10",
-"eta_note": "11/25 完成，12/3 裝櫃海運"
+"qty": 200,
+"date": "12/10 前",
+"state": "部分到貨 200",
+"warn": true
 },
 {
 "no": 12,
@@ -329,7 +319,7 @@
 "dm_price": "1999",
 "qty": null,
 "date": null,
-"state": "未定",
+"state": "未到貨",
 "eta": null,
 "eta_note": ""
 },
@@ -338,100 +328,80 @@
 "product": "縫隙彈蓋垃圾桶 奶油白",
 "dm_price": "699",
 "qty": null,
-"date": null,
-"state": "未定",
-"eta": null,
-"eta_note": ""
+"date": "12/10 前",
+"state": "已到貨"
 },
 {
 "no": 22,
 "product": "縫隙彈蓋垃圾桶 復古紅",
 "dm_price": "699",
 "qty": null,
-"date": null,
-"state": "未定",
-"eta": null,
-"eta_note": ""
+"date": "12/10 前",
+"state": "已到貨"
 },
 {
 "no": 23,
 "product": "吐司機免打孔掛勾 紅色",
 "dm_price": "149",
 "qty": null,
-"date": null,
-"state": "未定",
-"eta": null,
-"eta_note": ""
+"date": "12/10 前",
+"state": "已到貨"
 },
 {
 "no": 24,
 "product": "吐司機免打孔掛勾 黃色",
 "dm_price": "149",
 "qty": null,
-"date": null,
-"state": "未定",
-"eta": null,
-"eta_note": ""
+"date": "12/10 前",
+"state": "已到貨"
 },
 {
 "no": 25,
 "product": "珊瑚絨擦手巾 Pingu",
 "dm_price": "199",
 "qty": null,
-"date": null,
-"state": "重新報驗中",
-"eta": "2026-11-27",
-"eta_note": "已到臺灣"
+"date": "12/10 前",
+"state": "已到貨"
 },
 {
 "no": 26,
 "product": "珊瑚絨擦手巾 Pinga",
 "dm_price": "199",
 "qty": null,
-"date": null,
-"state": "重新報驗中",
-"eta": "2026-11-27",
-"eta_note": "已到臺灣"
+"date": "12/10 前",
+"state": "已到貨"
 },
 {
 "no": 27,
 "product": "復古波點髮夾2入組",
 "dm_price": "199",
 "qty": null,
-"date": null,
-"state": "待出貨",
-"eta": "2026-12-06",
-"eta_note": "11/26 出貨，海快"
+"date": "12/10 前",
+"state": "已到貨"
 },
 {
 "no": 28,
 "product": "萌趣角色髮夾3入組",
 "dm_price": "199",
 "qty": null,
-"date": null,
-"state": "待出貨",
-"eta": "2026-12-06",
-"eta_note": "11/26 出貨，海快"
+"date": "12/10 前",
+"state": "已到貨"
 },
 {
 "no": 29,
 "product": "蕾絲格紋髮圈",
 "dm_price": "249",
 "qty": null,
-"date": null,
-"state": "已出貨",
-"eta": "2026-12-01",
-"eta_note": "11/21 出貨，海快"
+"date": "12/10 前",
+"state": "已到貨"
 },
 {
 "no": 30,
 "product": "法式拼接髮圈",
 "dm_price": "249",
 "qty": null,
-"date": null,
-"state": "已出貨",
-"eta": "2026-12-01",
-"eta_note": "11/21 出貨，海快"
+"date": "12/10 前",
+"state": "已到貨"
 }
 ],
 "arrivals_note": "立體躺平餐盤為小七集點卡加價購商品。",
