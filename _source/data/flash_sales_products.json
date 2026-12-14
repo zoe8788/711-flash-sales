@@ -2661,10 +2661,10 @@
 "category": "戶外/旅行",
 "product": "(閱讀)MF折疊自動傘",
 "ordered": 500,
-"sold": 211,
-"revenue": 71783,
+"sold": 226,
+"revenue": 76886,
 "added": false,
-"retail_revenue": 105289,
+"retail_revenue": 112774,
 "retail_price": 499,
 "stock_in": 250,
 "weekly_cum": {
@@ -2672,7 +2672,8 @@
 "2026-11-15": 150,
 "2026-11-22": 170,
 "2026-11-29": 193,
-"2026-12-06": 211
+"2026-12-06": 211,
+"2026-12-13": 226
 }
 },
 {
@@ -2681,10 +2682,10 @@
 "category": "戶外/旅行",
 "product": "(溜冰)MF折疊自動傘",
 "ordered": 500,
-"sold": 266,
-"revenue": 90493,
+"sold": 285,
+"revenue": 96957,
 "added": false,
-"retail_revenue": 132734,
+"retail_revenue": 142215,
 "retail_price": 499,
 "stock_in": 250,
 "weekly_cum": {
@@ -2692,7 +2693,8 @@
 "2026-11-15": 200,
 "2026-11-22": 228,
 "2026-11-29": 249,
-"2026-12-06": 266
+"2026-12-06": 266,
+"2026-12-13": 285
 }
 },
 {
@@ -2701,10 +2703,10 @@
 "category": "餐廚用品",
 "product": "MF不鏽鋼冰壩杯",
 "ordered": 1000,
-"sold": 692,
-"revenue": 423607,
+"sold": 755,
+"revenue": 462172,
 "added": false,
-"retail_revenue": 552908,
+"retail_revenue": 603245,
 "retail_price": 799,
 "stock_in": 504,
 "weekly_cum": {
@@ -2712,7 +2714,8 @@
 "2026-11-15": 510,
 "2026-11-22": 590,
 "2026-11-29": 646,
-"2026-12-06": 692
+"2026-12-06": 692,
+"2026-12-13": 755
 }
 },
 {
@@ -2721,10 +2724,10 @@
 "category": "餐廚用品",
 "product": "MF立體造型馬克杯",
 "ordered": 1000,
-"sold": 636,
-"revenue": 172961,
+"sold": 642,
+"revenue": 174593,
 "added": true,
-"retail_revenue": 253764,
+"retail_revenue": 256158,
 "retail_price": 399,
 "stock_in": 400,
 "weekly_cum": {
@@ -2732,7 +2735,8 @@
 "2026-11-15": 496,
 "2026-11-22": 540,
 "2026-11-29": 586,
-"2026-12-06": 636
+"2026-12-06": 636,
+"2026-12-13": 642
 },
 "first_order": 800,
 "add_qty": 200,
@@ -2745,10 +2749,10 @@
 "category": "餐廚用品",
 "product": "MF立體造型陶盤",
 "ordered": 1395,
-"sold": 760,
-"revenue": 216258,
+"sold": 788,
+"revenue": 224225,
 "added": true,
-"retail_revenue": 303240,
+"retail_revenue": 314412,
 "retail_price": 399,
 "stock_in": 476,
 "weekly_cum": {
@@ -2756,7 +2760,8 @@
 "2026-11-15": 589,
 "2026-11-22": 678,
 "2026-11-29": 726,
-"2026-12-06": 760
+"2026-12-06": 760,
+"2026-12-13": 788
 },
 "first_order": 395,
 "add_qty": 1000,
@@ -2768,10 +2773,10 @@
 "category": "居家生活",
 "product": "(偷看)MF絨毛地墊",
 "ordered": 795,
-"sold": 629,
-"revenue": 207381,
+"sold": 659,
+"revenue": 217272,
 "added": true,
-"retail_revenue": 282421,
+"retail_revenue": 295891,
 "retail_price": 449,
 "stock_in": 300,
 "weekly_cum": {
@@ -2779,7 +2784,8 @@
 "2026-11-15": 470,
 "2026-11-22": 544,
 "2026-11-29": 593,
-"2026-12-06": 629
+"2026-12-06": 629,
+"2026-12-13": 659
 },
 "first_order": 295,
 "add_qty": 500,
@@ -2791,10 +2797,10 @@
 "category": "居家生活",
 "product": "(波點)MF絨毛地墊",
 "ordered": 895,
-"sold": 639,
-"revenue": 210678,
+"sold": 680,
+"revenue": 224196,
 "added": true,
-"retail_revenue": 286911,
+"retail_revenue": 305320,
 "retail_price": 449,
 "stock_in": 300,
 "weekly_cum": {
@@ -2802,7 +2808,8 @@
 "2026-11-15": 472,
 "2026-11-22": 541,
 "2026-11-29": 597,
-"2026-12-06": 639
+"2026-12-06": 639,
+"2026-12-13": 680
 },
 "first_order": 295,
 "add_qty": 600,
@@ -2814,10 +2821,10 @@
 "category": "女生包包/精品",
 "product": "(坐坐)MF造型票卡夾",
 "ordered": 800,
-"sold": 652,
-"revenue": 110906,
+"sold": 713,
+"revenue": 121282,
 "added": false,
-"retail_revenue": 162348,
+"retail_revenue": 177537,
 "retail_price": 249,
 "stock_in": 800,
 "weekly_cum": {
@@ -2825,7 +2832,8 @@
 "2026-11-15": 475,
 "2026-11-22": 536,
 "2026-11-29": 592,
-"2026-12-06": 652
+"2026-12-06": 652,
+"2026-12-13": 713
 }
 },
 {
@@ -2834,10 +2842,10 @@
 "category": "女生包包/精品",
 "product": "(乖寶寶)MF造型票卡夾",
 "ordered": 800,
-"sold": 611,
-"revenue": 103931,
+"sold": 659,
+"revenue": 112096,
 "added": false,
-"retail_revenue": 152139,
+"retail_revenue": 164091,
 "retail_price": 249,
 "stock_in": 800,
 "weekly_cum": {
@@ -2845,7 +2853,8 @@
 "2026-11-15": 476,
 "2026-11-22": 531,
 "2026-11-29": 574,
-"2026-12-06": 611
+"2026-12-06": 611,
+"2026-12-13": 659
 }
 },
 {
@@ -2854,10 +2863,10 @@
 "category": "娛樂收藏",
 "product": "(黃)MF星星鑰匙圈",
 "ordered": 500,
-"sold": 321,
-"revenue": 43480,
+"sold": 353,
+"revenue": 47814,
 "added": false,
-"retail_revenue": 63879,
+"retail_revenue": 70247,
 "retail_price": 199,
 "stock_in": 400,
 "weekly_cum": {
@@ -2865,7 +2874,8 @@
 "2026-11-15": 257,
 "2026-11-22": 282,
 "2026-11-29": 295,
-"2026-12-06": 321
+"2026-12-06": 321,
+"2026-12-13": 353
 }
 },
 {
@@ -2874,10 +2884,10 @@
 "category": "娛樂收藏",
 "product": "(粉)MF星星鑰匙圈",
 "ordered": 795,
-"sold": 477,
-"revenue": 64610,
+"sold": 493,
+"revenue": 66777,
 "added": true,
-"retail_revenue": 94923,
+"retail_revenue": 98107,
 "retail_price": 199,
 "stock_in": 800,
 "weekly_cum": {
@@ -2885,7 +2895,8 @@
 "2026-11-15": 363,
 "2026-11-22": 401,
 "2026-11-29": 440,
-"2026-12-06": 477
+"2026-12-06": 477,
+"2026-12-13": 493
 },
 "first_order": 495,
 "add_qty": 300,
@@ -2897,10 +2908,10 @@
 "category": "娛樂收藏",
 "product": "(紫)MF星星鑰匙圈",
 "ordered": 795,
-"sold": 476,
-"revenue": 64474,
+"sold": 494,
+"revenue": 66912,
 "added": true,
-"retail_revenue": 94724,
+"retail_revenue": 98306,
 "retail_price": 199,
 "stock_in": 800,
 "weekly_cum": {
@@ -2908,7 +2919,8 @@
 "2026-11-15": 355,
 "2026-11-22": 405,
 "2026-11-29": 440,
-"2026-12-06": 476
+"2026-12-06": 476,
+"2026-12-13": 494
 },
 "first_order": 495,
 "add_qty": 300,
@@ -2920,10 +2932,10 @@
 "category": "娛樂收藏",
 "product": "(橘)MF星星鑰匙圈",
 "ordered": 500,
-"sold": 380,
-"revenue": 51471,
+"sold": 414,
+"revenue": 56076,
 "added": false,
-"retail_revenue": 75620,
+"retail_revenue": 82386,
 "retail_price": 199,
 "stock_in": 400,
 "weekly_cum": {
@@ -2931,7 +2943,8 @@
 "2026-11-15": 294,
 "2026-11-22": 328,
 "2026-11-29": 351,
-"2026-12-06": 380
+"2026-12-06": 380,
+"2026-12-13": 414
 }
 },
 {
@@ -2940,10 +2953,10 @@
 "category": "居家生活",
 "product": "(米飛3839)MF室內拖",
 "ordered": 895,
-"sold": 588,
-"revenue": 180280,
+"sold": 606,
+"revenue": 185799,
 "added": true,
-"retail_revenue": 264012,
+"retail_revenue": 272094,
 "retail_price": 449,
 "stock_in": 300,
 "weekly_cum": {
@@ -2951,7 +2964,8 @@
 "2026-11-15": 445,
 "2026-11-22": 487,
 "2026-11-29": 554,
-"2026-12-06": 588
+"2026-12-06": 588,
+"2026-12-13": 606
 },
 "first_order": 295,
 "add_qty": 600,
@@ -2963,10 +2977,10 @@
 "category": "居家生活",
 "product": "(米飛4041)MF室內拖",
 "ordered": 595,
-"sold": 273,
-"revenue": 83701,
+"sold": 293,
+"revenue": 89833,
 "added": true,
-"retail_revenue": 122577,
+"retail_revenue": 131557,
 "retail_price": 449,
 "stock_in": 300,
 "weekly_cum": {
@@ -2974,7 +2988,8 @@
 "2026-11-15": 203,
 "2026-11-22": 229,
 "2026-11-29": 258,
-"2026-12-06": 273
+"2026-12-06": 273,
+"2026-12-13": 293
 },
 "first_order": 295,
 "add_qty": 300,
@@ -2986,10 +3001,10 @@
 "category": "居家生活",
 "product": "(小熊3839)MF室內拖",
 "ordered": 250,
-"sold": 202,
-"revenue": 61933,
+"sold": 208,
+"revenue": 63773,
 "added": false,
-"retail_revenue": 90698,
+"retail_revenue": 93392,
 "retail_price": 449,
 "stock_in": 240,
 "weekly_cum": {
@@ -2997,7 +3012,8 @@
 "2026-11-15": 145,
 "2026-11-22": 170,
 "2026-11-29": 194,
-"2026-12-06": 202
+"2026-12-06": 202,
+"2026-12-13": 208
 }
 },
 {
@@ -3006,10 +3022,10 @@
 "category": "居家生活",
 "product": "(小熊4041)MF室內拖",
 "ordered": 250,
-"sold": 185,
-"revenue": 56721,
+"sold": 193,
+"revenue": 59174,
 "added": false,
-"retail_revenue": 83065,
+"retail_revenue": 86657,
 "retail_price": 449,
 "stock_in": 240,
 "weekly_cum": {
@@ -3017,7 +3033,8 @@
 "2026-11-15": 140,
 "2026-11-22": 158,
 "2026-11-29": 177,
-"2026-12-06": 185
+"2026-12-06": 185,
+"2026-12-13": 193
 }
 },
 {
@@ -3026,10 +3043,10 @@
 "category": "髮飾",
 "product": "(黑白)MF髮夾2入組",
 "ordered": 800,
-"sold": 328,
-"revenue": 44427,
+"sold": 360,
+"revenue": 48761,
 "added": false,
-"retail_revenue": 65272,
+"retail_revenue": 71640,
 "retail_price": 199,
 "stock_in": 600,
 "weekly_cum": {
@@ -3037,7 +3054,8 @@
 "2026-11-15": 252,
 "2026-11-22": 285,
 "2026-11-29": 308,
-"2026-12-06": 328
+"2026-12-06": 328,
+"2026-12-13": 360
 }
 },
 {
@@ -3046,10 +3064,10 @@
 "category": "髮飾",
 "product": "(摩卡)MF髮夾2入組",
 "ordered": 800,
-"sold": 320,
-"revenue": 43344,
+"sold": 338,
+"revenue": 45782,
 "added": false,
-"retail_revenue": 63680,
+"retail_revenue": 67262,
 "retail_price": 199,
 "stock_in": 600,
 "weekly_cum": {
@@ -3057,7 +3075,8 @@
 "2026-11-15": 240,
 "2026-11-22": 273,
 "2026-11-29": 295,
-"2026-12-06": 320
+"2026-12-06": 320,
+"2026-12-13": 338
 }
 },
 {
@@ -3066,10 +3085,10 @@
 "category": "髮飾",
 "product": "(奶茶)MF髮夾2入組",
 "ordered": 1795,
-"sold": 1093,
-"revenue": 148048,
+"sold": 1179,
+"revenue": 159697,
 "added": true,
-"retail_revenue": 217507,
+"retail_revenue": 234621,
 "retail_price": 199,
 "stock_in": 800,
 "weekly_cum": {
@@ -3077,7 +3096,8 @@
 "2026-11-15": 892,
 "2026-11-22": 959,
 "2026-11-29": 1025,
-"2026-12-06": 1093
+"2026-12-06": 1093,
+"2026-12-13": 1179
 },
 "first_order": 795,
 "add_qty": 1000,
@@ -3089,10 +3109,10 @@
 "category": "髮飾",
 "product": "(緞帶)MF髮夾2入組",
 "ordered": 800,
-"sold": 463,
-"revenue": 62713,
+"sold": 495,
+"revenue": 67047,
 "added": false,
-"retail_revenue": 92137,
+"retail_revenue": 98505,
 "retail_price": 199,
 "stock_in": 600,
 "weekly_cum": {
@@ -3100,7 +3120,8 @@
 "2026-11-15": 364,
 "2026-11-22": 405,
 "2026-11-29": 434,
-"2026-12-06": 463
+"2026-12-06": 463,
+"2026-12-13": 495
 }
 },
 {
@@ -3109,10 +3130,10 @@
 "category": "髮飾",
 "product": "(點點)MF造型髮圈",
 "ordered": 800,
-"sold": 147,
-"revenue": 25005,
+"sold": 156,
+"revenue": 26536,
 "added": false,
-"retail_revenue": 36603,
+"retail_revenue": 38844,
 "retail_price": 249,
 "stock_in": 600,
 "weekly_cum": {
@@ -3120,7 +3141,8 @@
 "2026-11-15": 113,
 "2026-11-22": 128,
 "2026-11-29": 139,
-"2026-12-06": 147
+"2026-12-06": 147,
+"2026-12-13": 156
 }
 },
 {
@@ -3129,10 +3151,10 @@
 "category": "髮飾",
 "product": "(格紋)MF造型髮圈",
 "ordered": 800,
-"sold": 297,
-"revenue": 50519,
+"sold": 317,
+"revenue": 53921,
 "added": false,
-"retail_revenue": 73953,
+"retail_revenue": 78933,
 "retail_price": 249,
 "stock_in": 600,
 "weekly_cum": {
@@ -3140,7 +3162,8 @@
 "2026-11-15": 232,
 "2026-11-22": 263,
 "2026-11-29": 282,
-"2026-12-06": 297
+"2026-12-06": 297,
+"2026-12-13": 317
 }
 },
 {
@@ -3149,10 +3172,10 @@
 "category": "娛樂收藏",
 "product": "(白)MF針織小吊飾",
 "ordered": 2000,
-"sold": 1286,
-"revenue": 174189,
+"sold": 1420,
+"revenue": 192339,
 "added": false,
-"retail_revenue": 255914,
+"retail_revenue": 282580,
 "retail_price": 199,
 "stock_in": 1500,
 "weekly_cum": {
@@ -3160,7 +3183,8 @@
 "2026-11-15": 964,
 "2026-11-22": 1095,
 "2026-11-29": 1212,
-"2026-12-06": 1286
+"2026-12-06": 1286,
+"2026-12-13": 1420
 }
 },
 {
@@ -3169,10 +3193,10 @@
 "category": "娛樂收藏",
 "product": "(奶)MF針織小吊飾",
 "ordered": 2995,
-"sold": 1854,
-"revenue": 251125,
+"sold": 1985,
+"revenue": 268869,
 "added": true,
-"retail_revenue": 368946,
+"retail_revenue": 395015,
 "retail_price": 199,
 "stock_in": 2000,
 "weekly_cum": {
@@ -3180,7 +3204,8 @@
 "2026-11-15": 1391,
 "2026-11-22": 1557,
 "2026-11-29": 1726,
-"2026-12-06": 1854
+"2026-12-06": 1854,
+"2026-12-13": 1985
 },
 "first_order": 1995,
 "add_qty": 1000,
@@ -3192,10 +3217,10 @@
 "category": "娛樂收藏",
 "product": "(藍)MF針織小吊飾",
 "ordered": 2000,
-"sold": 1361,
-"revenue": 184347,
+"sold": 1489,
+"revenue": 201685,
 "added": false,
-"retail_revenue": 270839,
+"retail_revenue": 296311,
 "retail_price": 199,
 "stock_in": 1500,
 "weekly_cum": {
@@ -3203,7 +3228,8 @@
 "2026-11-15": 982,
 "2026-11-22": 1125,
 "2026-11-29": 1261,
-"2026-12-06": 1361
+"2026-12-06": 1361,
+"2026-12-13": 1489
 }
 },
 {
@@ -3212,10 +3238,10 @@
 "category": "女生包包/精品",
 "product": "MF萬花筒收納風琴包",
 "ordered": 2995,
-"sold": 1729,
-"revenue": 234193,
+"sold": 1728,
+"revenue": 234058,
 "added": true,
-"retail_revenue": 344071,
+"retail_revenue": 343872,
 "retail_price": 199,
 "stock_in": 1600,
 "weekly_cum": {
@@ -3223,7 +3249,8 @@
 "2026-11-15": 1580,
 "2026-11-22": 1732,
 "2026-11-29": 1731,
-"2026-12-06": 1729
+"2026-12-06": 1729,
+"2026-12-13": 1728
 },
 "first_order": 1995,
 "add_qty": 1000,
@@ -3236,10 +3263,10 @@
 "category": "女生包包/精品",
 "product": "米飛大頭絨毛零錢包",
 "ordered": 1000,
-"sold": 769,
-"revenue": 209129,
+"sold": 829,
+"revenue": 225446,
 "added": false,
-"retail_revenue": 306831,
+"retail_revenue": 330771,
 "retail_price": 399,
 "stock_in": 1000,
 "weekly_cum": {
@@ -3247,7 +3274,8 @@
 "2026-11-15": 616,
 "2026-11-22": 673,
 "2026-11-29": 726,
-"2026-12-06": 769
+"2026-12-06": 769,
+"2026-12-13": 829
 }
 },
 {
@@ -3256,10 +3284,10 @@
 "category": "女生包包/精品",
 "product": "小熊大頭絨毛零錢包",
 "ordered": 1000,
-"sold": 400,
-"revenue": 108780,
+"sold": 423,
+"revenue": 115035,
 "added": false,
-"retail_revenue": 159600,
+"retail_revenue": 168777,
 "retail_price": 399,
 "stock_in": 500,
 "weekly_cum": {
@@ -3267,7 +3295,8 @@
 "2026-11-15": 321,
 "2026-11-22": 357,
 "2026-11-29": 376,
-"2026-12-06": 400
+"2026-12-06": 400,
+"2026-12-13": 423
 }
 },
 {
@@ -3276,10 +3305,10 @@
 "category": "女生包包/精品",
 "product": "MF兩用飲料杯袋",
 "ordered": 2995,
-"sold": 2986,
-"revenue": 507919,
+"sold": 2985,
+"revenue": 507749,
 "added": true,
-"retail_revenue": 743514,
+"retail_revenue": 743265,
 "retail_price": 249,
 "stock_in": 3000,
 "weekly_cum": {
@@ -3287,7 +3316,8 @@
 "2026-11-15": 2571,
 "2026-11-22": 2876,
 "2026-11-29": 2987,
-"2026-12-06": 2986
+"2026-12-06": 2986,
+"2026-12-13": 2985
 },
 "first_order": 1995,
 "add_qty": 1000,
@@ -3310,7 +3340,8 @@
 "2026-11-15": 831,
 "2026-11-22": 927,
 "2026-11-29": 989,
-"2026-12-06": 988
+"2026-12-06": 988,
+"2026-12-13": 988
 }
 },
 {
@@ -3319,10 +3350,10 @@
 "category": "居家生活",
 "product": "MF手提收納箱",
 "ordered": 300,
-"sold": 174,
-"revenue": 106696,
+"sold": 186,
+"revenue": 114054,
 "added": false,
-"retail_revenue": 156426,
+"retail_revenue": 167214,
 "retail_price": 899,
 "stock_in": 300,
 "weekly_cum": {
@@ -3330,7 +3361,8 @@
 "2026-11-15": 139,
 "2026-11-22": 152,
 "2026-11-29": 159,
-"2026-12-06": 174
+"2026-12-06": 174,
+"2026-12-13": 186
 }
 },
 {
@@ -3350,7 +3382,8 @@
 "2026-11-15": 364,
 "2026-11-22": 444,
 "2026-11-29": 486,
-"2026-12-06": 486
+"2026-12-06": 486,
+"2026-12-13": 486
 }
 },
 {
@@ -3359,10 +3392,10 @@
 "category": "女生包包/精品",
 "product": "MF漫遊肩背包",
 "ordered": 495,
-"sold": 480,
-"revenue": 273672,
+"sold": 492,
+"revenue": 280514,
 "added": false,
-"retail_revenue": 383520,
+"retail_revenue": 393108,
 "retail_price": 799,
 "stock_in": 480,
 "weekly_cum": {
@@ -3370,7 +3403,8 @@
 "2026-11-15": 358,
 "2026-11-22": 412,
 "2026-11-29": 448,
-"2026-12-06": 480
+"2026-12-06": 480,
+"2026-12-13": 492
 }
 },
 {
@@ -3379,10 +3413,10 @@
 "category": "女生包包/精品",
 "product": "MF漫遊水桶包",
 "ordered": 500,
-"sold": 234,
-"revenue": 133414,
+"sold": 263,
+"revenue": 149948,
 "added": false,
-"retail_revenue": 186966,
+"retail_revenue": 210137,
 "retail_price": 799,
 "stock_in": 480,
 "weekly_cum": {
@@ -3390,7 +3424,8 @@
 "2026-11-15": 158,
 "2026-11-22": 188,
 "2026-11-29": 211,
-"2026-12-06": 234
+"2026-12-06": 234,
+"2026-12-13": 263
 }
 },
 {
@@ -3399,10 +3434,10 @@
 "category": "居家生活",
 "product": "米飛捲毛大頭抱枕",
 "ordered": 2695,
-"sold": 1183,
-"revenue": 563936,
+"sold": 1264,
+"revenue": 602549,
 "added": true,
-"retail_revenue": 826917,
+"retail_revenue": 883536,
 "retail_price": 699,
 "stock_in": 800,
 "weekly_cum": {
@@ -3410,7 +3445,8 @@
 "2026-11-15": 919,
 "2026-11-22": 1042,
 "2026-11-29": 1120,
-"2026-12-06": 1183
+"2026-12-06": 1183,
+"2026-12-13": 1264
 },
 "first_order": 795,
 "add_qty": 1900,
@@ -3422,10 +3458,10 @@
 "category": "居家生活",
 "product": "瑪蓮捲毛大頭抱枕",
 "ordered": 800,
-"sold": 718,
-"revenue": 342270,
+"sold": 747,
+"revenue": 356094,
 "added": false,
-"retail_revenue": 501882,
+"retail_revenue": 522153,
 "retail_price": 699,
 "stock_in": 800,
 "weekly_cum": {
@@ -3433,7 +3469,8 @@
 "2026-11-15": 559,
 "2026-11-22": 620,
 "2026-11-29": 673,
-"2026-12-06": 718
+"2026-12-06": 718,
+"2026-12-13": 747
 }
 },
 {
@@ -3442,10 +3479,10 @@
 "category": "戶外/旅行",
 "product": "MF折疊收納旅行袋",
 "ordered": 1500,
-"sold": 370,
-"revenue": 176380,
+"sold": 399,
+"revenue": 190204,
 "added": false,
-"retail_revenue": 258630,
+"retail_revenue": 278901,
 "retail_price": 699,
 "stock_in": 300,
 "weekly_cum": {
@@ -3453,7 +3490,8 @@
 "2026-11-15": 287,
 "2026-11-22": 318,
 "2026-11-29": 342,
-"2026-12-06": 370
+"2026-12-06": 370,
+"2026-12-13": 399
 }
 },
 {
@@ -3462,10 +3500,10 @@
 "category": "戶外/旅行",
 "product": "MF造型護照套",
 "ordered": 1000,
-"sold": 775,
-"revenue": 157868,
+"sold": 826,
+"revenue": 168257,
 "added": false,
-"retail_revenue": 231725,
+"retail_revenue": 246974,
 "retail_price": 299,
 "stock_in": 700,
 "weekly_cum": {
@@ -3473,7 +3511,8 @@
 "2026-11-15": 591,
 "2026-11-22": 668,
 "2026-11-29": 721,
-"2026-12-06": 775
+"2026-12-06": 775,
+"2026-12-13": 826
 }
 },
 {
@@ -3482,10 +3521,10 @@
 "category": "戶外/旅行",
 "product": "MF行李箱束帶",
 "ordered": 1500,
-"sold": 1002,
-"revenue": 204108,
+"sold": 1046,
+"revenue": 213071,
 "added": false,
-"retail_revenue": 299598,
+"retail_revenue": 312754,
 "retail_price": 299,
 "stock_in": 750,
 "weekly_cum": {
@@ -3493,7 +3532,8 @@
 "2026-11-15": 861,
 "2026-11-22": 923,
 "2026-11-29": 967,
-"2026-12-06": 1002
+"2026-12-06": 1002,
+"2026-12-13": 1046
 }
 },
 {
@@ -3502,10 +3542,10 @@
 "category": "髮飾",
 "product": "(格紋)MF長抓夾",
 "ordered": 1195,
-"sold": 365,
-"revenue": 49440,
+"sold": 394,
+"revenue": 53368,
 "added": true,
-"retail_revenue": 72635,
+"retail_revenue": 78406,
 "retail_price": 199,
 "stock_in": 200,
 "weekly_cum": {
@@ -3513,7 +3553,8 @@
 "2026-11-15": 279,
 "2026-11-22": 310,
 "2026-11-29": 340,
-"2026-12-06": 365
+"2026-12-06": 365,
+"2026-12-13": 394
 },
 "first_order": 195,
 "add_qty": 1000,
@@ -3525,10 +3566,10 @@
 "category": "髮飾",
 "product": "(紅白)MF長抓夾",
 "ordered": 600,
-"sold": 331,
-"revenue": 33713,
+"sold": 333,
+"revenue": 33917,
 "added": false,
-"retail_revenue": 49319,
+"retail_revenue": 49617,
 "retail_price": 149,
 "stock_in": 600,
 "weekly_cum": {
@@ -3536,7 +3577,8 @@
 "2026-11-15": 254,
 "2026-11-22": 283,
 "2026-11-29": 305,
-"2026-12-06": 331
+"2026-12-06": 331,
+"2026-12-13": 333
 }
 },
 {
@@ -3545,10 +3587,10 @@
 "category": "娛樂收藏",
 "product": "(單入)歡樂聖誕盲盒",
 "ordered": 2995,
-"sold": 2128,
-"revenue": 679257,
+"sold": 2352,
+"revenue": 750758,
 "added": false,
-"retail_revenue": 957600,
+"retail_revenue": 1058400,
 "retail_price": 450,
 "stock_in": 3000,
 "weekly_cum": {
@@ -3556,7 +3598,8 @@
 "2026-11-15": 1765,
 "2026-11-22": 1910,
 "2026-11-29": 2031,
-"2026-12-06": 2128
+"2026-12-06": 2128,
+"2026-12-13": 2352
 }
 },
 {
@@ -3565,10 +3608,10 @@
 "category": "娛樂收藏",
 "product": "(套組)歡樂聖誕盲盒",
 "ordered": 747,
-"sold": 312,
-"revenue": 597543,
+"sold": 346,
+"revenue": 662660,
 "added": true,
-"retail_revenue": 842088,
+"retail_revenue": 933854,
 "retail_price": 2699,
 "stock_in": 744,
 "weekly_cum": {
@@ -3576,7 +3619,8 @@
 "2026-11-15": 263,
 "2026-11-22": 283,
 "2026-11-29": 298,
-"2026-12-06": 312
+"2026-12-06": 312,
+"2026-12-13": 346
 },
 "first_order": 495,
 "add_qty": 252,
@@ -3588,14 +3632,15 @@
 "category": "戶外/旅行",
 "product": "PG旅行收納袋三件組",
 "ordered": 1485,
-"sold": 521,
-"revenue": 141686,
+"sold": 785,
+"revenue": 213481,
 "added": false,
 "retail_price": 399,
 "weekly_cum": {
-"2026-12-09": 521
+"2026-12-09": 521,
+"2026-12-13": 785
 },
-"retail_revenue": 207879
+"retail_revenue": 313215
 },
 {
 "campaign": "pingu-2612",
@@ -3603,14 +3648,15 @@
 "category": "女生包包/精品",
 "product": "PG收納風琴包",
 "ordered": 980,
-"sold": 884,
-"revenue": 119738,
+"sold": 981,
+"revenue": 132877,
 "added": false,
 "retail_price": 199,
 "weekly_cum": {
-"2026-12-09": 884
+"2026-12-09": 884,
+"2026-12-13": 981
 },
-"retail_revenue": 175916
+"retail_revenue": 195219
 },
 {
 "campaign": "pingu-2612",
@@ -3618,14 +3664,15 @@
 "category": "女生包包/精品",
 "product": "PG兩用雙杯飲料袋",
 "ordered": 1980,
-"sold": 488,
-"revenue": 83009,
+"sold": 787,
+"revenue": 133869,
 "added": false,
 "retail_price": 249,
 "weekly_cum": {
-"2026-12-09": 488
+"2026-12-09": 488,
+"2026-12-13": 787
 },
-"retail_revenue": 121512
+"retail_revenue": 195963
 },
 {
 "campaign": "pingu-2612",
@@ -3633,14 +3680,15 @@
 "category": "服飾",
 "product": "(視力檢查)PG印花T恤",
 "ordered": 247,
-"sold": 175,
-"revenue": 83423,
+"sold": 247,
+"revenue": 117746,
 "added": false,
 "retail_price": 699,
 "weekly_cum": {
-"2026-12-09": 175
+"2026-12-09": 175,
+"2026-12-13": 247
 },
-"retail_revenue": 122325
+"retail_revenue": 172653
 },
 {
 "campaign": "pingu-2612",
@@ -3648,14 +3696,15 @@
 "category": "服飾",
 "product": "(復古水洗)PG印花T恤",
 "ordered": 247,
-"sold": 63,
-"revenue": 30032,
+"sold": 93,
+"revenue": 44333,
 "added": false,
 "retail_price": 699,
 "weekly_cum": {
-"2026-12-09": 63
+"2026-12-09": 63,
+"2026-12-13": 93
 },
-"retail_revenue": 44037
+"retail_revenue": 65007
 },
 {
 "campaign": "pingu-2612",
@@ -3663,14 +3712,15 @@
 "category": "女生包包/精品",
 "product": "PG條紋刺繡翻轉包",
 "ordered": 792,
-"sold": 224,
-"revenue": 76205,
+"sold": 344,
+"revenue": 117029,
 "added": false,
 "retail_price": 499,
 "weekly_cum": {
-"2026-12-09": 224
+"2026-12-09": 224,
+"2026-12-13": 344
 },
-"retail_revenue": 111776
+"retail_revenue": 171656
 },
 {
 "campaign": "pingu-2612",
@@ -3678,14 +3728,15 @@
 "category": "女生包包/精品",
 "product": "PG牛仔肩背包",
 "ordered": 297,
-"sold": 93,
-"revenue": 31639,
+"sold": 151,
+"revenue": 51371,
 "added": false,
 "retail_price": 499,
 "weekly_cum": {
-"2026-12-09": 93
+"2026-12-09": 93,
+"2026-12-13": 151
 },
-"retail_revenue": 46407
+"retail_revenue": 75349
 },
 {
 "campaign": "pingu-2612",
@@ -3693,14 +3744,15 @@
 "category": "居家生活",
 "product": "PG造型地墊",
 "ordered": 297,
-"sold": 112,
-"revenue": 30458,
+"sold": 187,
+"revenue": 50854,
 "added": false,
 "retail_price": 399,
 "weekly_cum": {
-"2026-12-09": 112
+"2026-12-09": 112,
+"2026-12-13": 187
 },
-"retail_revenue": 44688
+"retail_revenue": 74613
 },
 {
 "campaign": "pingu-2612",
@@ -3708,14 +3760,15 @@
 "category": "戶外/旅行",
 "product": "PG甜甜圈旅行枕",
 "ordered": 495,
-"sold": 155,
-"revenue": 63310,
+"sold": 272,
+"revenue": 111099,
 "added": false,
 "retail_price": 599,
 "weekly_cum": {
-"2026-12-09": 155
+"2026-12-09": 155,
+"2026-12-13": 272
 },
-"retail_revenue": 92845
+"retail_revenue": 162928
 },
 {
 "campaign": "pingu-2612",
@@ -3723,14 +3776,15 @@
 "category": "戶外/旅行",
 "product": "PG折疊自動傘",
 "ordered": 594,
-"sold": 135,
-"revenue": 45927,
+"sold": 237,
+"revenue": 80627,
 "added": false,
 "retail_price": 499,
 "weekly_cum": {
-"2026-12-09": 135
+"2026-12-09": 135,
+"2026-12-13": 237
 },
-"retail_revenue": 67365
+"retail_revenue": 118263
 },
 {
 "campaign": "pingu-2612",
@@ -3738,14 +3792,15 @@
 "category": "戶外/旅行",
 "product": "PG車用頸枕",
 "ordered": 792,
-"sold": 257,
-"revenue": 69891,
+"sold": 454,
+"revenue": 123465,
 "added": false,
 "retail_price": 399,
 "weekly_cum": {
-"2026-12-09": 257
+"2026-12-09": 257,
+"2026-12-13": 454
 },
-"retail_revenue": 102543
+"retail_revenue": 181146
 },
 {
 "campaign": "pingu-2612",
@@ -3753,14 +3808,15 @@
 "category": "居家生活",
 "product": "PG護腕滑鼠墊",
 "ordered": 396,
-"sold": 184,
-"revenue": 37481,
+"sold": 314,
+"revenue": 63962,
 "added": false,
 "retail_price": 299,
 "weekly_cum": {
-"2026-12-09": 184
+"2026-12-09": 184,
+"2026-12-13": 314
 },
-"retail_revenue": 55016
+"retail_revenue": 93886
 },
 {
 "campaign": "pingu-2612",
@@ -3768,14 +3824,15 @@
 "category": "餐廚用品",
 "product": "(粉色)PG造型保溫瓶",
 "ordered": 792,
-"sold": 41,
-"revenue": 24797,
+"sold": 64,
+"revenue": 38708,
 "added": false,
 "retail_price": 799,
 "weekly_cum": {
-"2026-12-09": 41
+"2026-12-09": 41,
+"2026-12-13": 64
 },
-"retail_revenue": 32759
+"retail_revenue": 51136
 },
 {
 "campaign": "pingu-2612",
@@ -3783,14 +3840,15 @@
 "category": "餐廚用品",
 "product": "(藍色)PG造型保溫瓶",
 "ordered": 792,
-"sold": 105,
-"revenue": 63504,
+"sold": 178,
+"revenue": 107654,
 "added": false,
 "retail_price": 799,
 "weekly_cum": {
-"2026-12-09": 105
+"2026-12-09": 105,
+"2026-12-13": 178
 },
-"retail_revenue": 83895
+"retail_revenue": 142222
 },
 {
 "campaign": "pingu-2612",
@@ -3798,14 +3856,15 @@
 "category": "餐廚用品",
 "product": "(PINGU)立體餐盤",
 "ordered": 495,
-"sold": 271,
-"revenue": 73698,
+"sold": 403,
+"revenue": 109595,
 "added": false,
 "retail_price": 399,
 "weekly_cum": {
-"2026-12-09": 271
+"2026-12-09": 271,
+"2026-12-13": 403
 },
-"retail_revenue": 108129
+"retail_revenue": 160797
 },
 {
 "campaign": "pingu-2612",
@@ -3813,14 +3872,15 @@
 "category": "餐廚用品",
 "product": "(PINGA)立體餐盤",
 "ordered": 495,
-"sold": 154,
-"revenue": 41880,
+"sold": 231,
+"revenue": 62820,
 "added": false,
 "retail_price": 399,
 "weekly_cum": {
-"2026-12-09": 154
+"2026-12-09": 154,
+"2026-12-13": 231
 },
-"retail_revenue": 61446
+"retail_revenue": 92169
 },
 {
 "campaign": "pingu-2612",
@@ -3828,14 +3888,15 @@
 "category": "餐廚用品",
 "product": "(PINGU)躺平餐盤",
 "ordered": 495,
-"sold": 117,
-"revenue": 31818,
+"sold": 174,
+"revenue": 47319,
 "added": false,
 "retail_price": 399,
 "weekly_cum": {
-"2026-12-09": 117
+"2026-12-09": 117,
+"2026-12-13": 174
 },
-"retail_revenue": 46683
+"retail_revenue": 69426
 },
 {
 "campaign": "pingu-2612",
@@ -3843,14 +3904,15 @@
 "category": "餐廚用品",
 "product": "(PINGA)躺平餐盤",
 "ordered": 495,
-"sold": 87,
-"revenue": 23660,
+"sold": 133,
+"revenue": 36170,
 "added": false,
 "retail_price": 399,
 "weekly_cum": {
-"2026-12-09": 87
+"2026-12-09": 87,
+"2026-12-13": 133
 },
-"retail_revenue": 34713
+"retail_revenue": 53067
 },
 {
 "campaign": "pingu-2612",
@@ -3858,14 +3920,15 @@
 "category": "居家生活",
 "product": "(奶油白)PG彈蓋垃圾桶",
 "ordered": 297,
-"sold": 27,
-"revenue": 13183,
+"sold": 48,
+"revenue": 23436,
 "added": false,
 "retail_price": 699,
 "weekly_cum": {
-"2026-12-09": 27
+"2026-12-09": 27,
+"2026-12-13": 48
 },
-"retail_revenue": 18873
+"retail_revenue": 33552
 },
 {
 "campaign": "pingu-2612",
@@ -3873,14 +3936,15 @@
 "category": "居家生活",
 "product": "(復古紅)PG彈蓋垃圾桶",
 "ordered": 297,
-"sold": 19,
-"revenue": 9277,
+"sold": 35,
+"revenue": 17089,
 "added": false,
 "retail_price": 699,
 "weekly_cum": {
-"2026-12-09": 19
+"2026-12-09": 19,
+"2026-12-13": 35
 },
-"retail_revenue": 13281
+"retail_revenue": 24465
 },
 {
 "campaign": "pingu-2612",
@@ -3888,14 +3952,15 @@
 "category": "居家生活",
 "product": "(PINGU)珊瑚絨擦手巾",
 "ordered": 495,
-"sold": 78,
-"revenue": 10811,
+"sold": 149,
+"revenue": 20652,
 "added": false,
 "retail_price": 199,
 "weekly_cum": {
-"2026-12-09": 78
+"2026-12-09": 78,
+"2026-12-13": 149
 },
-"retail_revenue": 15522
+"retail_revenue": 29651
 },
 {
 "campaign": "pingu-2612",
@@ -3903,14 +3968,15 @@
 "category": "居家生活",
 "product": "(PINGA)珊瑚絨擦手巾",
 "ordered": 495,
-"sold": 78,
-"revenue": 10811,
+"sold": 132,
+"revenue": 18296,
 "added": false,
 "retail_price": 199,
 "weekly_cum": {
-"2026-12-09": 78
+"2026-12-09": 78,
+"2026-12-13": 132
 },
-"retail_revenue": 15522
+"retail_revenue": 26268
 },
 {
 "campaign": "pingu-2612",
@@ -3918,14 +3984,15 @@
 "category": "髮飾",
 "product": "PG復古波點髮夾2入組",
 "ordered": 792,
-"sold": 106,
-"revenue": 14358,
+"sold": 180,
+"revenue": 24382,
 "added": false,
 "retail_price": 199,
 "weekly_cum": {
-"2026-12-09": 106
+"2026-12-09": 106,
+"2026-12-13": 180
 },
-"retail_revenue": 21094
+"retail_revenue": 35820
 },
 {
 "campaign": "pingu-2612",
@@ -3933,14 +4000,15 @@
 "category": "髮飾",
 "product": "PG萌趣角色髮夾3入組",
 "ordered": 792,
-"sold": 332,
-"revenue": 44969,
+"sold": 533,
+"revenue": 72194,
 "added": false,
 "retail_price": 199,
 "weekly_cum": {
-"2026-12-09": 332
+"2026-12-09": 332,
+"2026-12-13": 533
 },
-"retail_revenue": 66068
+"retail_revenue": 106067
 },
 {
 "campaign": "pingu-2612",
@@ -3948,14 +4016,15 @@
 "category": "髮飾",
 "product": "PG蕾絲格紋髮圈",
 "ordered": 792,
-"sold": 45,
-"revenue": 7654,
+"sold": 69,
+"revenue": 11736,
 "added": false,
 "retail_price": 249,
 "weekly_cum": {
-"2026-12-09": 45
+"2026-12-09": 45,
+"2026-12-13": 69
 },
-"retail_revenue": 11205
+"retail_revenue": 17181
 },
 {
 "campaign": "pingu-2612",
@@ -3963,14 +4032,15 @@
 "category": "髮飾",
 "product": "PG法式拼接髮圈",
 "ordered": 792,
-"sold": 70,
-"revenue": 11907,
+"sold": 108,
+"revenue": 18371,
 "added": false,
 "retail_price": 249,
 "weekly_cum": {
-"2026-12-09": 70
+"2026-12-09": 70,
+"2026-12-13": 108
 },
-"retail_revenue": 17430
+"retail_revenue": 26892
 },
 {
 "campaign": "pingu-2612",
@@ -3978,14 +4048,15 @@
 "category": "戶外/旅行",
 "product": "PG汽車遮陽板",
 "ordered": 396,
-"sold": 245,
-"revenue": 49907,
+"sold": 395,
+"revenue": 80462,
 "added": false,
 "retail_price": 299,
 "weekly_cum": {
-"2026-12-09": 245
+"2026-12-09": 245,
+"2026-12-13": 395
 },
-"retail_revenue": 73255
+"retail_revenue": 118105
 },
 {
 "campaign": "pingu-2612",
@@ -3993,14 +4064,15 @@
 "category": "餐廚用品",
 "product": "PG2.8L主廚造型砂鍋組",
 "ordered": 297,
-"sold": 74,
-"revenue": 102564,
+"sold": 119,
+"revenue": 164934,
 "added": false,
 "retail_price": 1999,
 "weekly_cum": {
-"2026-12-09": 74
+"2026-12-09": 74,
+"2026-12-13": 119
 },
-"retail_revenue": 147926
+"retail_revenue": 237881
 },
 {
 "campaign": "pingu-2612",
@@ -4008,14 +4080,15 @@
 "category": "居家生活",
 "product": "(紅)PG吐司機免打孔掛勾",
 "ordered": 792,
-"sold": 162,
-"revenue": 17010,
+"sold": 276,
+"revenue": 28980,
 "added": false,
 "retail_price": 149,
 "weekly_cum": {
-"2026-12-09": 162
+"2026-12-09": 162,
+"2026-12-13": 276
 },
-"retail_revenue": 24138
+"retail_revenue": 41124
 },
 {
 "campaign": "pingu-2612",
@@ -4023,13 +4096,14 @@
 "category": "居家生活",
 "product": "(黃)PG吐司機免打孔掛勾",
 "ordered": 792,
-"sold": 151,
-"revenue": 15855,
+"sold": 251,
+"revenue": 26355,
 "added": false,
 "retail_price": 149,
 "weekly_cum": {
-"2026-12-09": 151
+"2026-12-09": 151,
+"2026-12-13": 251
 },
-"retail_revenue": 22499
+"retail_revenue": 37399
 }
 ]

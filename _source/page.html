@@ -1008,7 +1008,7 @@ function drawWeekly(camp,sel){
     return {i,from,to:D(w),days,qty,rev,phase};});
   // forecast
   const last=per[per.length-1],prev=per.length>1?per[per.length-2]:null;
-  const r=prev?Math.max(0,Math.min(1,(last.rev/last.days)/(prev.rev/prev.days))):null;
+  const r=prev?Math.max(0,Math.min(0.9,(last.rev/last.days)/(prev.rev/prev.days))):null;
   const asof=weeks[weeks.length-1];const remain=Math.max(0,dd(asof,endStr));
   const fc={low:0,high:0,lowQ:0,highQ:0};const futWeeks=[];
   items.forEach((it)=>{
@@ -1045,7 +1045,7 @@ function drawWeekly(camp,sel){
     card2('預估・保守',money(doneRev+fc.low),`${fInt(doneQ+fc.lowQ)} 件・售出率 ${ord?fPct((doneQ+fc.lowQ)/ord):'—'}`),
     card2('預估・上限',money(doneRev+fc.high),`${fInt(doneQ+fc.highQ)} 件・售出率 ${ord?fPct((doneQ+fc.highQ)/ord):'—'}`));
   body.append(box);
-  body.append(el('p','fs-wk-note',remain>0?`算法：保守＝每項商品依最近一週的日銷量，往後每週再乘上「本週÷上週」的日均衰退比例${r==null?'（只有一週資料，先以 50% 計）':`（${fPct(r)}）`}；上限＝維持最近一週的日銷量不變。兩者每項商品都不超過剩餘下單量。${camp.points_start&&D(asof)<D(camp.points_start)?`接下來進入集點期（${md(D(camp.points_start))} 起），銷售速度通常和快閃購不同，預估會隨每週新資料修正。`:'預估會隨每週新資料修正。'}`:'檔期已結束，以上為最終結果。'));
+  body.append(el('p','fs-wk-note',remain>0?`算法：保守＝每項商品依最近一週的日銷量，往後每週再乘上「本週÷上週」的日均衰退比例${r==null?'（只有一週資料，先以 50% 計）':`（${fPct(r)}，最多以 90% 計，避免銷量回升時保守值等於上限）`}；上限＝維持最近一週的日銷量不變。兩者每項商品都不超過剩餘下單量。${camp.points_start&&D(asof)<D(camp.points_start)?`接下來進入集點期（${md(D(camp.points_start))} 起），銷售速度通常和快閃購不同，預估會隨每週新資料修正。`:'預估會隨每週新資料修正。'}`:'檔期已結束，以上為最終結果。'));
   // 3. sell-through by added / not added
   body.append(el('h3','fs-wk-h','售出率統計：有追加 vs 未追加'));
   const grp=[['有追加',items.filter((it)=>it.added)],['未追加',items.filter((it)=>!it.added)]];
